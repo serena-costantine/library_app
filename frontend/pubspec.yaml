@@ -1,0 +1,40 @@
+name: frontend
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  http: ^1.1.0
+  flutter_secure_storage: ^8.0.0
+  shared_preferences: ^2.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/cookbooks1.png
+    - assets/cookbooks2.png
+    - assets/cookbooks3.png
+    - assets/art1.png
+    - assets/art2.png
+    - assets/art3.png
+    - assets/sciences1.png
+    - assets/sciences2.png
+    - assets/sciences3.png
+    - assets/politics1.png
+    - assets/politics2.png
+    - assets/politics3.png
+
+
